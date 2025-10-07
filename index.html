@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expandable Side Bar</title>
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<body class="sb-expanded">
+  <aside>
+    <nav>
+      <ul>
+        <li><a href="#" class="active"><i class="bx bx-home"></i><span>Home</span></a></li>
+        <li><a href="#"><i class='bx bx-line-chart'></i><span>Quotes</span></a></li>
+        <li><a href="#"><i class='bx bx-analyse'></i><span>Trade</span></a></li>
+        <li><a href="#"><i class='bx bx-test-tube'></i><span>Research</span></a></li>
+        <li><a href="#"><i class='bx bx-news'></i><span>StreetSmart</span></a></li>
+        <li><a href="#"><i class='bx bx-coin-stack'></i><span>Mutual Fund</span></a></li>
+        <li><a href="#" data-resize-btn><i class='bx bx-chevrons-right'></i><span>Collapse</span></a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main>
+    <h1>Expandable menu</h1>
+    <p>Praesent nec quam sem. Nam mollis ex in elit sagittis lobortis. Suspendisse mi lectus, elementum at rhoncus nec, malesuada quis arcu. Fusce vehicula consequat nulla, eget ullamcorper orci rutrum nec. Curabitur nulla augue, malesuada ac orci at, congue malesuada urna. Aliquam et lobortis quam. Nunc consectetur sem a ultricies placerat. Curabitur at aliquet enim. Aliquam erat volutpat. Quisque et tellus nec enim suscipit posuere non eu diam. Phasellus efficitur interdum nisl. Donec blandit bibendum justo volutpat elementum. Nunc libero nunc, tristique et magna ut, lobortis consectetur ex.</p>
+    <p>Vivamus posuere facilisis erat, ac tempor tellus consectetur sit amet. Pellentesque tincidunt enim quis dolor sollicitudin bibendum. Phasellus eu erat vitae nibh condimentum finibus. Duis a dolor augue. Curabitur pharetra efficitur turpis nec fermentum. Nulla et est mi. Mauris vitae lectus malesuada lectus congue vulputate quis sed tellus. Suspendisse feugiat ut lectus at blandit. Cras fermentum dolor risus. Fusce augue augue, molestie vel mi sagittis, efficitur euismod nulla.</p>
+    <p>Ut ac velit at orci dictum sagittis id et purus. Maecenas suscipit aliquam orci, non euismod est porta in. Maecenas semper ornare odio at aliquam. Donec eu pharetra justo, at pulvinar nisl. Vivamus fringilla, turpis et mollis pretium, arcu ipsum consectetur ligula, nec sodales sapien mi quis justo. Praesent bibendum luctus ex, non iaculis eros condimentum vitae. Morbi massa est, laoreet ut sagittis sed, sollicitudin nec nibh. Aliquam pellentesque mattis felis, eget ultrices ligula luctus nec. Cras sagittis semper erat, rhoncus vehicula felis efficitur a. Proin vitae dignissim tellus. Aenean eu luctus mauris. Aenean pellentesque semper leo, ut mattis tortor lobortis in. Nam pretium semper risus, ac aliquet eros congue eu. Sed rhoncus tempor enim, quis mattis nunc fringilla sed.</p>
+    <p>Aliquam erat volutpat. Donec imperdiet nisl vitae dictum blandit. Sed dapibus, mauris et efficitur eleifend, velit libero auctor mi, nec volutpat est orci eu neque. Praesent quis viverra mi, et lobortis leo. Aliquam erat volutpat. Nullam commodo massa a pellentesque posuere. Nam tempor lobortis tristique. Donec sollicitudin quam non risus facilisis commodo. Proin sagittis, lacus ut efficitur sodales, nunc enim tempor turpis, ac ultricies mauris leo sit amet magna.</p>
+    <p>Nullam at eleifend ante. Nullam mattis sem eget sem bibendum, eget efficitur nisl mollis. Etiam et ipsum tincidunt, rutrum eros quis, elementum libero. Pellentesque vehicula ac ipsum sit amet laoreet. Curabitur magna metus, dictum non pulvinar at, cursus cursus risus. Morbi non quam orci. Aliquam ut quam eget neque euismod cursus. Sed et massa dignissim, volutpat tortor sed, lacinia erat. Aenean fringilla gravida convallis. Nulla leo urna, tristique sit amet nisi a, sollicitudin semper diam. Fusce sagittis suscipit dui vel iaculis.</p>
+  </main>
+
+  <script>
+    const resizeBtn = document.querySelector('[data-resize-btn]');
+
+    resizeBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      document.body.classList.toggle('sb-expanded');
+    });
+
+  </script>
+</body>
+
+</html>
